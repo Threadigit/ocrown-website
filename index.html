@@ -7,22 +7,29 @@
     <meta name="description" content="O'crown Global Services - Your premier partner for luxury travel experiences and cutting-edge technology solutions worldwide." />
     <title>O'crown Global Services | Premium Travels & Technology Solutions</title>
     
-    <!-- Google Fonts -->
+    <!-- Google Fonts - Elegant Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   </head>
   <body>
     <!-- Navigation -->
-    <nav class="nav">
+    <nav class="nav" id="navbar">
       <div class="nav-container">
-        <a href="#" class="logo">O'crown Global</a>
-        <ul class="nav-menu">
+        <a href="#" class="logo">O'crown<span>'</span>Global</a>
+        
+        <ul class="nav-menu" id="navMenu">
           <li><a href="#about">About</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#testimonials">Testimonials</a></li>
           <li><a href="#contact" class="nav-cta">Get Started</a></li>
         </ul>
+        
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </nav>
 
@@ -30,44 +37,66 @@
     <section class="hero" id="home">
       <div class="hero-container">
         <div class="hero-content">
-          <h1 class="hero-title">Discover Your Next Adventure</h1>
-          <p class="hero-subtitle">Experience world-class travel and innovative technology solutions that transform your journey</p>
-          <a href="#services" class="btn-circular">
-            <span>Explore Now</span>
-            <svg class="btn-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none">
-              <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
+          <div class="hero-label">
+            <span class="dot"></span>
+            Welcome to O'crown Global
+          </div>
+          
+          <h1 class="hero-title">
+            Where <span class="highlight">Luxury Travel</span> Meets Innovative Technology
+          </h1>
+          
+          <p class="hero-subtitle">
+            Experience world-class travel and cutting-edge technology solutions that transform your journey into extraordinary moments.
+          </p>
+          
+          <div class="hero-buttons">
+            <a href="#services" class="btn btn-primary">
+              Explore Services
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              Contact Us
+            </a>
+          </div>
+          
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-count="500">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="250">0</span>
+              <span class="stat-label">Clients</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="45">0</span>
+              <span class="stat-label">Countries</span>
+            </div>
+          </div>
         </div>
         
-        <div class="hero-image-wrapper">
+        <div class="hero-visual">
           <img src="/hero-bg.png" alt="Luxury tropical destination" class="hero-image">
           
           <!-- Floating Destination Card -->
-          <div class="floating-card">
-            <div class="floating-card-header">
-              <span class="floating-card-label">Featured Destination</span>
-              <span class="floating-card-rating">⭐ 4.9</span>
+          <div class="floating-card destination">
+            <span class="card-label">Featured Destination</span>
+            <h3 class="card-title">Maldives Paradise</h3>
+            <div class="card-meta">
+              <span class="card-rating">⭐ 4.9</span>
+              <span class="card-price">From £2,499</span>
             </div>
-            <h3 class="floating-card-title">Maldives Paradise</h3>
-            <p class="floating-card-price">From $2,499</p>
           </div>
-        </div>
-      </div>
-      
-      <!-- Floating Stats Badges -->
-      <div class="stats-badges">
-        <div class="stat-badge">
-          <span class="stat-number">500+</span>
-          <span class="stat-label">Projects</span>
-        </div>
-        <div class="stat-badge">
-          <span class="stat-number">250+</span>
-          <span class="stat-label">Clients</span>
-        </div>
-        <div class="stat-badge">
-          <span class="stat-number">45+</span>
-          <span class="stat-label">Countries</span>
+          
+          <!-- Floating Stats Card -->
+          <div class="floating-card stats">
+            <span class="card-label">This Month</span>
+            <h3 class="card-title">+42%</h3>
+            <span class="card-rating">Growth Rate</span>
+          </div>
         </div>
       </div>
     </section>
@@ -76,25 +105,64 @@
     <section class="about" id="about">
       <div class="container">
         <div class="about-grid">
-          <div class="about-content">
-            <h2 class="section-title">Excellence in Every Journey</h2>
-            <p class="section-description">At O'crown Global Services, we merge luxury travel experiences with cutting-edge technology solutions. Our mission is to create seamless, unforgettable experiences that exceed expectations.</p>
+          <div class="about-content fade-in">
+            <span class="section-label">About Us</span>
+            <h2 class="section-title">Excellence in Every <span class="accent">Journey</span></h2>
+            
+            <div class="about-text">
+              <p>At O'crown Global Services, we merge luxury travel experiences with cutting-edge technology solutions. Our mission is to create seamless, unforgettable experiences that exceed expectations.</p>
+              <p>With a presence in over 45 countries and a team of dedicated professionals, we deliver unparalleled service quality that transforms aspirations into reality.</p>
+            </div>
+            
+            <div class="about-features">
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="feature-content">
+                  <h4>Trusted Excellence</h4>
+                  <p>Over a decade of delivering premium experiences worldwide.</p>
+                </div>
+              </div>
+              
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                    <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" stroke="currentColor" stroke-width="2"/>
+                  </svg>
+                </div>
+                <div class="feature-content">
+                  <h4>Global Reach</h4>
+                  <p>Serving clients across 45+ countries with local expertise.</p>
+                </div>
+              </div>
+              
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="feature-content">
+                  <h4>Innovation First</h4>
+                  <p>Pioneering technology solutions for modern businesses.</p>
+                </div>
+              </div>
+            </div>
           </div>
           
-          <div class="values-grid">
-            <div class="value-card">
-              <h3 class="value-title">Mission</h3>
-              <p class="value-text">To deliver unparalleled service quality that transforms aspirations into reality across travel and technology domains.</p>
+          <div class="about-images slide-in-right">
+            <div class="about-image">
+              <img src="/travels-service.png" alt="Luxury travel experience">
             </div>
-            
-            <div class="value-card">
-              <h3 class="value-title">Vision</h3>
-              <p class="value-text">To be the world's most trusted partner for premium experiences and innovative solutions.</p>
+            <div class="about-image">
+              <img src="/tech-service.png" alt="Technology solutions">
             </div>
-            
-            <div class="value-card">
-              <h3 class="value-title">Values</h3>
-              <p class="value-text">Excellence, Innovation, Integrity, and Passion drive everything we do.</p>
+            <div class="about-image">
+              <img src="/testimonial-2.png" alt="Client success">
             </div>
           </div>
         </div>
@@ -104,33 +172,50 @@
     <!-- Services Section -->
     <section class="services" id="services">
       <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Signature Experiences</h2>
-          <p class="section-subtitle">Curated services designed to elevate your journey</p>
+        <div class="services-header fade-in">
+          <span class="section-label">Our Services</span>
+          <h2 class="section-title">Signature <span class="accent">Experiences</span></h2>
+          <p class="section-description">Curated services designed to elevate your journey and transform your business.</p>
         </div>
         
         <div class="services-grid">
           <!-- Travels Service -->
-          <div class="service-card service-card-large">
-            <div class="service-image-wrapper">
-              <img src="/travels-service.png" alt="Luxury Travel Services" class="service-image">
+          <div class="service-card fade-in">
+            <div class="service-image">
+              <img src="/travels-service.png" alt="Luxury Travel Services">
             </div>
             <div class="service-content">
+              <div class="service-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M7.5 4.21l4.5 2.6 4.5-2.6M7.5 19.79V14.6L3 12M21 12l-4.5 2.6v5.19M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
               <h3 class="service-title">Travels & Tours</h3>
-              <p class="service-description">Embark on extraordinary journeys with our bespoke travel experiences</p>
+              <p class="service-description">Embark on extraordinary journeys with our bespoke travel experiences tailored to your desires.</p>
               
               <ul class="service-features">
-                <li>Premium Flight Bookings & VIP Services</li>
-                <li>Curated Luxury Travel Packages</li>
-                <li>Bespoke Itinerary Planning</li>
-                <li>Exclusive Hotel Reservations</li>
-                <li>Private Transportation & Concierge</li>
-                <li>Global Tour Experiences</li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Premium Flight Bookings & VIP Services
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Curated Luxury Travel Packages
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Bespoke Itinerary Planning
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Private Transportation & Concierge
+                </li>
               </ul>
               
-              <a href="#contact" class="btn-text">
+              <a href="#contact" class="btn-link">
                 Learn More
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                   <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </a>
@@ -138,26 +223,42 @@
           </div>
           
           <!-- Technology Service -->
-          <div class="service-card service-card-large">
-            <div class="service-image-wrapper">
-              <img src="/tech-service.png" alt="Technology Solutions" class="service-image">
+          <div class="service-card fade-in">
+            <div class="service-image">
+              <img src="/tech-service.png" alt="Technology Solutions">
             </div>
             <div class="service-content">
+              <div class="service-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2" stroke="currentColor" stroke-width="2"/>
+                  <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
               <h3 class="service-title">Technologies</h3>
-              <p class="service-description">Transform your business with innovative technology solutions</p>
+              <p class="service-description">Transform your business with innovative technology solutions designed for the modern era.</p>
               
               <ul class="service-features">
-                <li>Custom Software Development</li>
-                <li>Web & Mobile Applications</li>
-                <li>Cloud Solutions & Infrastructure</li>
-                <li>Cybersecurity & Data Protection</li>
-                <li>AI & Machine Learning Integration</li>
-                <li>Digital Transformation Consulting</li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Custom Software Development
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Web & Mobile Applications
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Cloud Solutions & Infrastructure
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  AI & Digital Transformation
+                </li>
               </ul>
               
-              <a href="#contact" class="btn-text">
+              <a href="#contact" class="btn-link">
                 Learn More
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                   <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </a>
@@ -170,38 +271,66 @@
     <!-- Testimonials Section -->
     <section class="testimonials" id="testimonials">
       <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Client Moments</h2>
-          <p class="section-subtitle">Stories from our valued clients</p>
+        <div class="testimonials-header fade-in">
+          <span class="section-label">Testimonials</span>
+          <h2 class="section-title">Client <span class="accent">Stories</span></h2>
+          <p class="section-description">Hear from our valued clients about their experiences with O'crown Global.</p>
         </div>
         
         <div class="testimonials-grid">
-          <div class="testimonial-card" style="background-image: url('/testimonial-1.png')">
-            <div class="testimonial-content">
-              <p class="testimonial-text">"O'crown Global transformed our honeymoon into an unforgettable adventure. Every detail was perfect!"</p>
-              <div class="testimonial-author">
+          <div class="testimonial-card fade-in">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">O'crown Global transformed our honeymoon into an unforgettable adventure. Every detail was meticulously planned and executed perfectly!</p>
+            <div class="testimonial-author">
+              <img src="/testimonial-1.png" alt="Sarah Johnson" class="author-avatar">
+              <div class="author-info">
                 <p class="author-name">Sarah & Michael Johnson</p>
-                <p class="author-title">Luxury Travel Clients</p>
+                <p class="author-role">Luxury Travel Clients</p>
+              </div>
+              <div class="testimonial-rating">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
               </div>
             </div>
           </div>
           
-          <div class="testimonial-card" style="background-image: url('/testimonial-2.png')">
-            <div class="testimonial-content">
-              <p class="testimonial-text">"Their technology solutions increased our sales by 240%. The team's expertise is unmatched."</p>
-              <div class="testimonial-author">
+          <div class="testimonial-card fade-in">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">Their technology solutions increased our sales by 240%. The team's expertise in modern software development is truly unmatched.</p>
+            <div class="testimonial-author">
+              <img src="/testimonial-2.png" alt="David Chen" class="author-avatar">
+              <div class="author-info">
                 <p class="author-name">David Chen</p>
-                <p class="author-title">CEO, Luxe Fashion Group</p>
+                <p class="author-role">CEO, Luxe Fashion Group</p>
+              </div>
+              <div class="testimonial-rating">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
               </div>
             </div>
           </div>
           
-          <div class="testimonial-card" style="background-image: url('/testimonial-1.png')">
-            <div class="testimonial-content">
-              <p class="testimonial-text">"From concept to deployment, O'crown's tech team delivered beyond expectations. True innovation partners."</p>
-              <div class="testimonial-author">
+          <div class="testimonial-card fade-in">
+            <div class="testimonial-quote">"</div>
+            <p class="testimonial-text">From concept to deployment, O'crown's tech team delivered beyond expectations. They are true innovation partners.</p>
+            <div class="testimonial-author">
+              <img src="/testimonial-1.png" alt="Amara Okafor" class="author-avatar">
+              <div class="author-info">
                 <p class="author-name">Amara Okafor</p>
-                <p class="author-title">CTO, NextGen Solutions</p>
+                <p class="author-role">CTO, NextGen Solutions</p>
+              </div>
+              <div class="testimonial-rating">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
               </div>
             </div>
           </div>
@@ -213,15 +342,21 @@
     <section class="contact" id="contact">
       <div class="container">
         <div class="contact-grid">
-          <div class="contact-info">
-            <h2 class="section-title">Start Your Journey</h2>
-            <p class="section-description">Ready to experience excellence? Get in touch with our team today.</p>
+          <div class="contact-info fade-in">
+            <span class="section-label">Contact Us</span>
+            <h2 class="section-title">Start Your <span class="accent">Journey</span></h2>
+            
+            <div class="contact-text">
+              <p>Ready to experience excellence? Get in touch with our team today and let us create something extraordinary together.</p>
+            </div>
             
             <div class="contact-details">
               <div class="contact-item">
-                <svg class="contact-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                  <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
+                <div class="contact-icon-wrapper">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
                 <div>
                   <p class="contact-label">Email Us</p>
                   <p class="contact-value">info@ocrownglobal.com</p>
@@ -229,10 +364,12 @@
               </div>
               
               <div class="contact-item">
-                <svg class="contact-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
-                </svg>
+                <div class="contact-icon-wrapper">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                  </svg>
+                </div>
                 <div>
                   <p class="contact-label">Global Presence</p>
                   <p class="contact-value">45+ Countries Worldwide</p>
@@ -240,10 +377,12 @@
               </div>
               
               <div class="contact-item">
-                <svg class="contact-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                  <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
-                  <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                </svg>
+                <div class="contact-icon-wrapper">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
                 <div>
                   <p class="contact-label">Response Time</p>
                   <p class="contact-value">Within 24 hours</p>
@@ -252,22 +391,24 @@
             </div>
           </div>
           
-          <div class="contact-form-wrapper">
+          <div class="contact-form-wrapper slide-in-right">
+            <h3 class="form-title">Send us a message</h3>
             <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-              <!-- Web3Forms Access Key - sends to Info@ocrownglobal.com -->
+              <!-- Web3Forms Access Key -->
               <input type="hidden" name="access_key" value="51832536-6088-4ae7-a4a4-437648414018">
-              <!-- Custom configuration -->
               <input type="hidden" name="subject" value="New Contact Form Submission - O'crown Global">
               <input type="hidden" name="from_name" value="O'crown Global Contact Form">
               
-              <div class="form-group">
-                <label for="name">Full Name</label>
-                <input type="text" id="name" name="name" required>
-              </div>
-              
-              <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" required>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name</label>
+                  <input type="text" id="name" name="name" placeholder="John Doe" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                </div>
               </div>
               
               <div class="form-group">
@@ -282,7 +423,7 @@
               
               <div class="form-group">
                 <label for="message">Your Message</label>
-                <textarea id="message" name="message" rows="4" required></textarea>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us about your project or travel plans..." required></textarea>
               </div>
               
               <button type="submit" class="btn-submit">
@@ -302,14 +443,70 @@
     <!-- Footer -->
     <footer class="footer">
       <div class="container">
-        <div class="footer-content">
+        <div class="footer-grid">
           <div class="footer-brand">
-            <h3 class="footer-logo">O'crown Global</h3>
-            <p class="footer-tagline">Excellence in Travel & Technology</p>
+            <h3 class="footer-logo">O'crown<span>'</span>Global</h3>
+            <p class="footer-description">Your premier partner for luxury travel experiences and cutting-edge technology solutions worldwide.</p>
+            <div class="footer-social">
+              <a href="#" class="social-link" aria-label="Facebook">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Twitter">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/>
+                </svg>
+              </a>
+            </div>
           </div>
           
-          <div class="footer-copyright">
-            <p>&copy; 2026 O'crown Global Services. All rights reserved.</p>
+          <div class="footer-column">
+            <h4>Services</h4>
+            <ul class="footer-links">
+              <li><a href="#services">Travels & Tours</a></li>
+              <li><a href="#services">Technology Solutions</a></li>
+              <li><a href="#contact">Consulting</a></li>
+              <li><a href="#contact">Support</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-column">
+            <h4>Company</h4>
+            <ul class="footer-links">
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-column">
+            <h4>Legal</h4>
+            <ul class="footer-links">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <p class="footer-copyright">&copy; 2026 O'crown Global Services. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
           </div>
         </div>
       </div>
